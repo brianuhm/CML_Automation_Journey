@@ -1,7 +1,5 @@
 # CML_Automation_Journey
 Cisco CCNP Automation Studies
-
-CML Automation Journey
 ======================
 I started this process as I was studying for the CCNP ENCOR exam and decided I would share it for educational
 purposes and to reflect back on when I need a refresher. I will focus on creating labs that revolve around the 
